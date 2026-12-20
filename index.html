@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>无锡市新安中学 · 校园生活</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 导航 -->
+<nav class="nav">
+  <div class="logo"><span class="badge">新安</span>无锡市新安中学</div>
+  <button class="menu-btn" onclick="document.querySelector('.menu').classList.toggle('on')">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="menu">
+    <li><a href="#home" class="active">首页</a></li>
+    <li><a href="#building">校园建筑</a></li>
+    <li><a href="#teacher">师生风采</a></li>
+    <li><a href="food.html">食堂餐饮</a></li>
+    <li><a href="playground.html">体育运动</a></li>
+    <li><a href="activity.html">社团活动</a></li>
+  </ul>
+</nav>
+
+<!-- 首屏：操场大图 -->
+<section class="hero" id="home">
+  <img class="hero-bg" src="img/playground.jpg" alt="新安中学操场">
+  <div class="hero-mask"></div>
+  <div class="hero-text">
+    <div class="hello">WUXI XINAN MIDDLE SCHOOL</div>
+    <h1>无锡市新安中学</h1>
+    <div class="slogan">文华校园 · 大学菜园</div>
+    <div class="sub">红砖书香里成长，蓝白校服下奔跑</div>
+    <div class="hero-btns">
+      <a class="btn btn-main" href="#building">走进校园</a>
+      <a class="btn btn-ghost" href="activity.html">社团活动</a>
+    </div>
+  </div>
+  <div class="scroll-down">⌄</div>
+</section>
+
+<!-- 简介 -->
+<section class="wrap about">
+  <h2 class="title">认识<span>新安中学</span></h2>
+  <p class="lead">从红砖教学楼到飘香的食堂，从清晨的跑道到夜晚的舞台，<strong>这里是少年们真实生长的校园</strong>。</p>
+  <div class="cards">
+    <div class="card"><b>红砖</b><p>教学楼立面</p></div>
+    <div class="card"><b>蓝白</b><p>中学统一校服</p></div>
+    <div class="card"><b>四时</b><p>春游秋游研学</p></div>
+    <div class="card"><b>多彩</b><p>社团与艺术节</p></div>
+  </div>
+</section>
+
+<!-- 校园建筑 -->
+<section class="wrap block gray" id="building">
+  <h2 class="title">校园<span>建筑</span></h2>
+  <p class="lead">红砖与玻璃交错的教学楼，紫墙木桌的阅读空间，<strong>每一处都为学习而设计</strong>。</p>
+
+  <div class="detail">
+    <div class="pic tall"><img src="img/building-main.jpg" alt="新安中学红砖教学楼"></div>
+    <div class="txt">
+      <span class="tag tag-hot">标志性建筑</span>
+      <h3>红砖教学楼</h3>
+      <p>橙红色砖墙搭配银色竖向饰柱与大面积玻璃窗，中间竖条百叶让立面更有节奏。阳光斜照时，整栋楼是暖的。</p>
+      <ul class="param">
+        <li><span>立面</span>橙红面砖 + 银色金属饰柱</li>
+        <li><span>开窗</span>大面宽玻璃窗，采光充足</li>
+        <li><span>细节</span>横向百叶遮阳，层间线条分明</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="detail reverse">
+    <div class="pic mid"><img src="img/reading-room.jpg" alt="校园阅读空间"></div>
+    <div class="txt">
+      <span class="tag">阅读空间</span>
+      <h3>书香阅读角</h3>
+      <p>紫色竖纹背景墙配金线山形轮廓，木色六边桌与原木椅围合出安静的一角。墙上「读书」二字与书形装饰，让这里成为课后最想去的地方。</p>
+      <ul class="param">
+        <li><span>配色</span>紫墙 + 原木 + 金线</li>
+        <li><span>桌型</span>六边形拼桌，便于小组共读</li>
+        <li><span>配套</span>整墙书架，绿植点缀</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="grid-2 small">
+    <div class="mini"><img src="img/classroom.jpg" alt="教室"><div><b>标准教室</b><p>绿色黑板配木色讲台，蓝色课桌椅整齐排列</p></div></div>
+    <div class="mini"><img src="img/gym.jpg" alt="体育馆"><div><b>室内体育馆</b><p>木地板球场与钢架屋顶，侧墙通高窗采光</p></div></div>
+  </div>
+</section>
+
+<!-- 师生风采 -->
+<section class="wrap block" id="teacher">
+  <h2 class="title">师生<span>风采</span></h2>
+  <p class="lead">讲台上的讲解，走廊里的笑谈，<strong>最好的教育是并肩同行的样子</strong>。</p>
+
+  <div class="detail">
+    <div class="pic tall"><img src="img/teacher-student.jpg" alt="老师与学生合影"></div>
+    <div class="txt">
+      <span class="tag tag-hot">师生同框</span>
+      <h3>亦师亦友</h3>
+      <p>教室里，老师站在学生中间，蓝白校服与浅蓝衬衫是同一片颜色。没有人紧张，镜头前都是舒展的笑。</p>
+      <ul class="param">
+        <li><span>场景</span>教室讲台旁</li>
+        <li><span>校服</span>白色衣身 + 蓝色肩袖，袖侧双白条</li>
+        <li><span>校徽</span>左胸圆形蓝色系徽记</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="grid-2">
+    <div class="pic mid"><img src="img/teacher-blackboard.jpg" alt="老师在黑板前授课"></div>
+    <div class="txt">
+      <h3>一堂课的背影</h3>
+      <p>面向黑板的那一分钟，粉笔落下，下面的笔尖也跟着动。教室的安静是有声音的。</p>
+      <p>课堂之外，是奔跑、是排队、是排队时还在说话的那几个同学。</p>
+      <div class="tags">
+        <span>课堂讲授</span><span>答疑辅导</span><span>晨读陪伴</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 食堂入口 -->
+<section class="wrap block gray" id="food">
+  <h2 class="title">食堂<span>一刻</span></h2>
+  <p class="lead">「大学菜园 · 文华校园」——<strong>日落时分的窗边，是食堂最好看的时候</strong>。</p>
+  <div class="grid-2">
+    <div class="pic tall"><img src="img/canteen-smile.jpg" alt="食堂里的学生"></div>
+    <div class="txt">
+      <h3>一顿热饭的时间</h3>
+      <p>不锈钢餐盘里三菜一饭，一盒牛奶靠在旁边。午后的斜阳穿过红窗框，落在笑起来的脸上。</p>
+      <p>长条餐桌坐得满满当当，筷子声、说话声、椅子挪动声，混在一起就是校园最踏实的背景音。</p>
+      <a class="btn btn-main" href="food.html">查看本周菜单</a>
+    </div>
+  </div>
+</section>
+
+<!-- 社团活动入口 -->
+<section class="wrap block" id="activity">
+  <h2 class="title">活动<span>社团</span></h2>
+  <p class="lead">春游队伍走过花树，舞台灯光亮起来，<strong>课堂之外的青春同样精彩</strong>。</p>
+  <div class="gallery">
+    <figure class="gitem big"><img src="img/outing-spring.jpg" alt="春游排队"><p>春游 · 花树下的队伍</p></figure>
+    <figure class="gitem"><img src="img/club-dance.jpg" alt="社团舞蹈"><p>舞蹈社团排练</p></figure>
+    <figure class="gitem"><img src="img/art-festival.jpg" alt="文化艺术节"><p>中学校园文化艺术节</p></figure>
+    <figure class="gitem"><img src="img/activity-stage.jpg" alt="舞台演出"><p>社团展演舞台</p></figure>
+  </div>
+  <div style="text-align:center"><a class="btn btn-main" href="activity.html">进入活动专区</a></div>
+</section>
+
+<footer class="foot">
+  <div style="font-weight:800;font-size:17px">无锡市新安中学</div>
+  <p>文华校园 · 大学菜园　|　校园风貌展示站点</p>
+  <p style="opacity:.6;font-size:12px;margin-top:10px">站内图片为校园风貌示意素材</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

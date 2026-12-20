@@ -1,0 +1,148 @@
+/* ===== 无锡市新安中学 · 校园网站样式 ===== */
+:root{
+  --red:#f7412d; --orange:#ff6b35; --amber:#ff9f1c; --yellow:#ffc93c;
+  --deep:#c1121f; --cream:#fff4e0; --dark:#2b2b2b; --gray:#f7f7f7;
+  --blue:#1d4e89;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;color:var(--dark);line-height:1.7;background:#fff}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+
+/* ---- 导航 ---- */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;
+  justify-content:space-between;padding:12px 24px;background:rgba(255,255,255,.95);
+  box-shadow:0 2px 12px rgba(0,0,0,.08);transition:.3s}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:var(--deep)}
+.logo .badge{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,var(--blue),#3d7bc4);
+  color:#fff;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;flex:none}
+.menu{list-style:none;display:flex;gap:6px;flex-wrap:wrap}
+.menu a{padding:8px 14px;border-radius:20px;font-weight:600;font-size:15px;color:#444;transition:.25s;display:inline-block}
+.menu a:hover,.menu a.active{background:linear-gradient(90deg,var(--red),var(--orange));color:#fff}
+.back{padding:8px 16px;border-radius:20px;background:linear-gradient(90deg,var(--red),var(--orange));color:#fff;font-weight:600}
+.menu-btn{display:none;background:none;border:none;flex-direction:column;gap:5px;cursor:pointer}
+.menu-btn span{width:24px;height:3px;background:var(--deep);border-radius:2px}
+
+/* ---- Hero ---- */
+.hero{position:relative;height:100vh;min-height:560px;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-mask{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.28),rgba(193,18,31,.3))}
+.hero-text{position:relative;text-align:center;color:#fff;padding:0 20px;text-shadow:0 2px 8px rgba(0,0,0,.35)}
+.hello{letter-spacing:3px;font-size:13px;opacity:.9}
+.hero-text h1{font-size:54px;font-weight:900;margin:10px 0;letter-spacing:2px}
+.slogan{font-size:26px;font-weight:800;color:var(--yellow)}
+.sub{margin-top:8px;font-size:15px;opacity:.95}
+.hero-btns{margin-top:26px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn{padding:11px 26px;border-radius:26px;font-weight:700;font-size:15px;transition:.25s;display:inline-block}
+.btn-main{background:linear-gradient(90deg,var(--red),var(--orange));color:#fff;box-shadow:0 6px 16px rgba(247,65,45,.4)}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(247,65,45,.5)}
+.btn-ghost{background:rgba(255,255,255,.2);color:#fff;border:2px solid #fff}
+.btn-ghost:hover{background:#fff;color:var(--red)}
+.scroll-down{position:absolute;bottom:24px;left:50%;transform:translateX(-50%);color:#fff;font-size:28px;
+  animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,8px)}}
+
+/* ---- 页头横幅（子页） ---- */
+.page-hero{position:relative;height:44vh;min-height:280px;overflow:hidden;display:flex;align-items:flex-end;margin-top:60px}
+.page-hero img.ph-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.page-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.2),rgba(193,18,31,.55))}
+.page-hero .ph-txt{position:relative;z-index:2;color:#fff;padding:0 0 26px}
+.page-hero h1{font-size:38px;font-weight:900;letter-spacing:2px}
+.page-hero p{opacity:.92;font-size:15px}
+
+/* ---- 通用标题 ---- */
+.title{text-align:center;font-size:30px;font-weight:900;margin:50px 0 14px;color:var(--deep)}
+.title span{background:linear-gradient(90deg,var(--red),var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{text-align:center;max-width:760px;margin:0 auto 30px;color:#555;font-size:16px}
+.lead strong{color:var(--red)}
+
+/* ---- 简介卡片 ---- */
+.about{padding-bottom:20px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:26px 0 40px}
+.card{background:linear-gradient(135deg,#fff,var(--cream));border:2px solid #ffe3b3;border-radius:16px;
+  padding:22px;text-align:center;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 12px 24px rgba(255,159,28,.25)}
+.card b{font-size:24px;color:var(--red);display:block;margin-bottom:6px}
+.card p{font-size:14px;color:#666}
+
+/* ---- 板块 ---- */
+.block{padding:30px 0 40px}
+.gray{background:var(--gray)}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center}
+.pic img{border-radius:16px;box-shadow:0 8px 20px rgba(0,0,0,.12);width:100%;object-fit:cover}
+.pic.tall img{height:420px;object-fit:cover}
+.pic.mid img{height:320px;object-fit:cover}
+.pic.wide img{width:100%;height:400px;object-fit:cover;border-radius:16px;margin:10px 0 24px;box-shadow:0 8px 20px rgba(0,0,0,.12)}
+.txt h3{font-size:22px;color:var(--deep);margin-bottom:10px}
+.txt p{color:#555;margin-bottom:12px}
+.menu-list,.param{list-style:none}
+.menu-list li,.param li{padding:9px 0;border-bottom:1px dashed #f0c96b;color:#444}
+.menu-list li span,.param li span{display:inline-block;min-width:64px;font-weight:800;color:var(--red);margin-right:8px}
+
+/* ---- 建筑详情 ---- */
+.detail{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center;margin:26px 0;
+  background:#fff;border-radius:18px;padding:18px;box-shadow:0 6px 16px rgba(0,0,0,.08)}
+.detail.reverse{direction:rtl}
+.detail.reverse>*{direction:ltr}
+.tag{display:inline-block;padding:3px 12px;border-radius:12px;font-size:12px;font-weight:700;
+  background:#eee;color:#666;margin-bottom:8px}
+.tag-hot{background:linear-gradient(90deg,var(--red),var(--orange));color:#fff}
+.grid-2.small .mini{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,.08);transition:.3s}
+.grid-2.small .mini:hover{transform:translateY(-5px)}
+.grid-2.small .mini img{width:100%;height:180px;object-fit:cover}
+.grid-2.small .mini div{padding:12px 14px}
+.grid-2.small .mini b{color:var(--deep);font-size:16px}
+.grid-2.small .mini p{font-size:13px;color:#666;margin-top:4px}
+
+/* ---- 图集 ---- */
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0 30px}
+.galleryfigure,.gitem{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 4px 10px rgba(0,0,0,.08);transition:.3s}
+.gitem:hover{transform:translateY(-4px);box-shadow:0 10px 20px rgba(0,0,0,.14)}
+.gitem img{width:100%;height:170px;object-fit:cover}
+.gitem p{padding:10px 12px;font-size:13px;color:#555;font-weight:600}
+.gitem.big{grid-column:span 2}
+.gitem.big img{height:220px}
+
+/* ---- 活动 ---- */
+.act-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.act{background:linear-gradient(135deg,var(--orange),var(--yellow));border-radius:14px;padding:20px;
+  text-align:center;font-weight:700;color:#fff;transition:.3s}
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.person{background:#fff;border-radius:14px;padding:16px;text-align:center;box-shadow:0 4px 12px rgba(0,0,0,.08);transition:.3s}
+.stu{display:grid;grid-template-columns:340px 1fr;gap:26px;align-items:center}
+.tags span{padding:6px 14px;border-radius:16px;background:linear-gradient(90deg,var(--red),var(--orange));color:#fff;font-size:13px;font-weight:600;display:inline-block;margin:4px 6px 4px 0}
+
+/* ---- 周菜单 / 提示 ---- */
+.week{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:20px 0 30px}
+.day{background:linear-gradient(135deg,#fff,var(--cream));border:2px solid #ffe3b3;border-radius:12px;padding:14px}
+.tips{background:var(--cream);border-radius:14px;padding:20px;margin:20px 0}
+.act-detail{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+.ad{background:linear-gradient(135deg,#fff,var(--cream));border-left:5px solid var(--orange);border-radius:10px;padding:16px}
+
+/* ---- 灯箱 ---- */
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:200;padding:30px}
+.lb.on{display:flex}
+.lb img{max-width:100%;max-height:88vh;border-radius:10px;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+.lb .close{position:absolute;top:18px;right:26px;color:#fff;font-size:36px;cursor:pointer;line-height:1}
+.lb .cap{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#fff;font-size:14px;opacity:.85}
+
+/* ---- 页脚 ---- */
+.foot{background:linear-gradient(90deg,var(--deep),var(--red));color:#fff;text-align:center;padding:30px 20px}
+.foot p{opacity:.9;font-size:14px;margin-top:6px}
+
+@media(max-width:900px){
+  .cards,.act-grid,.people,.gallery{grid-template-columns:repeat(2,1fr)}
+  .grid-2,.detail,.stu{grid-template-columns:1fr}
+  .detail.reverse{direction:ltr}
+  .hero-text h1{font-size:38px}
+  .slogan{font-size:20px}
+  .menu-btn{display:flex}
+  .menu{position:fixed;top:60px;left:0;right:0;flex-direction:column;background:#fff;
+    padding:12px;box-shadow:0 8px 16px rgba(0,0,0,.1);display:none}
+  .menu.on{display:flex}
+  .week{grid-template-columns:repeat(2,1fr)}
+  .pic.tall img,.pic.mid img{height:260px}
+  .gitem.big{grid-column:span 1}
+}
